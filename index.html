@@ -1,0 +1,417 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>フエ市の紹介 - Giới thiệu Huế | Linh's Project</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;700&family=Noto+Sans+JP:wght@400;500;700&family=Playfair+Display:wght@700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- ===================== NAVBAR ===================== -->
+    <nav class="navbar" id="navbar">
+      <a href="#" class="nav-logo">
+        <div class="nav-logo-icon">🏯</div>
+        <div class="nav-logo-text">
+          フエ市の紹介
+          <span>Giới thiệu Huế</span>
+        </div>
+      </a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">フエとは</a></li>
+        <li><a href="#heritage">世界遺産</a></li>
+        <li><a href="#food">グルメ</a></li>
+        <li><a href="#tips">旅のヒント</a></li>
+        <li><a href="#me">作者について</a></li>
+      </ul>
+
+      <button
+        class="hamburger"
+        id="hamburger"
+        aria-label="メニューを開く"
+        aria-expanded="false"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </nav>
+
+    <!-- Mobile menu -->
+    <div
+      class="mobile-menu"
+      id="mobileMenu"
+      role="navigation"
+      aria-label="モバイルメニュー"
+    >
+      <a href="#about" class="mobile-nav-link"
+        ><span class="m-icon">🗺️</span>フエとは / Giới thiệu</a
+      >
+      <a href="#heritage" class="mobile-nav-link"
+        ><span class="m-icon">🏯</span>世界遺産 / Di sản</a
+      >
+      <div class="mobile-menu-divider"></div>
+      <a href="#food" class="mobile-nav-link"
+        ><span class="m-icon">🍜</span>グルメ / Ẩm thực</a
+      >
+      <a href="#tips" class="mobile-nav-link"
+        ><span class="m-icon">✈️</span>旅のヒント / Mẹo du lịch</a
+      >
+      <div class="mobile-menu-divider"></div>
+      <a href="#me" class="mobile-nav-link"
+        ><span class="m-icon">👤</span>作者について / Tác giả</a
+      >
+    </div>
+
+    <!-- Backdrop -->
+    <div class="menu-backdrop" id="menuBackdrop"></div>
+
+    <!-- ===================== HERO ===================== -->
+    <div class="hero">
+      <div class="hero-tag">ベトナム古都 / Cố đô Việt Nam</div>
+      <h1>🏯 フエ市の紹介</h1>
+      <p class="hero-sub">Giới thiệu thành phố Huế</p>
+      <div class="hero-desc">
+        はじめまして、チュオン・ヴィト・リンと申します。ベトナムの古都、フエ市の出身です。現在は東京のIT専門学校に在籍し、エンジニアになるために日々勉強に励んでいます。このサイトは私の故郷フエの魅力をお伝えするために制作しました。
+      </div>
+      <div class="hero-scroll-hint">
+        <svg
+          width="16"
+          height="16"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+        >
+          <path d="M12 5v14M5 12l7 7 7-7" />
+        </svg>
+        スクロールしてください
+      </div>
+    </div>
+
+    <!-- ===================== ABOUT HUE ===================== -->
+    <section id="about">
+      <div class="section-label fade-up">Introduction / 概要</div>
+      <h2 class="section-title fade-up">フエ市とは？</h2>
+      <div class="section-divider fade-up"></div>
+      <p
+        class="fade-up"
+        style="
+          font-size: 15px;
+          color: var(--muted);
+          margin-bottom: 32px;
+          max-width: 680px;
+        "
+      >
+        フエはベトナム中部に位置する古都で、かつて阮（グエン）朝の首都でした。静かで落ち着いた雰囲気と、美しい香江（フォン川）で有名です。
+        <br /><br />
+        <em style="color: var(--brown)"
+          >Huế là thành phố cổ miền Trung Việt Nam, từng là kinh đô của triều
+          Nguyễn, nổi tiếng với sông Hương thơ mộng và không khí yên bình.</em
+        >
+      </p>
+      <div class="about-grid">
+        <div class="about-card fade-up">
+          <span class="icon">🗺️</span>
+          <h3>位置 / Vị trí</h3>
+          <p>
+            ベトナム中部、トゥアティエン＝フエ省の省都。<br /><em
+              >Tỉnh lỵ Thừa Thiên Huế, miền Trung.</em
+            >
+          </p>
+        </div>
+        <div class="about-card fade-up">
+          <span class="icon">👥</span>
+          <h3>人口 / Dân số</h3>
+          <p>
+            約35万人（市区）。観光客は年間300万人超。<br /><em
+              >~350,000 người, hơn 3 triệu khách/năm.</em
+            >
+          </p>
+        </div>
+        <div class="about-card fade-up">
+          <span class="icon">🌡️</span>
+          <h3>気候 / Khí hậu</h3>
+          <p>
+            熱帯モンスーン気候。雨季は9〜12月。<br /><em
+              >Nhiệt đới gió mùa, mùa mưa tháng 9-12.</em
+            >
+          </p>
+        </div>
+        <div class="about-card fade-up">
+          <span class="icon">🏅</span>
+          <h3>世界遺産 / Di sản</h3>
+          <p>
+            1993年、王宮群がユネスコ世界遺産に登録。<br /><em
+              >Được UNESCO công nhận năm 1993.</em
+            >
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <hr class="section-sep" />
+
+    <!-- ===================== HERITAGE ===================== -->
+    <section id="heritage">
+      <div class="section-label fade-up">World Heritage / 世界遺産</div>
+      <h2 class="section-title fade-up">フエの歴史的建造物</h2>
+      <div class="section-divider fade-up"></div>
+
+      <div class="heritage-block fade-up">
+        <div class="heritage-header">
+          <div>
+            <h3>🏯 フエ王宮（大内）</h3>
+            <p style="font-size: 13px; opacity: 0.8">
+              Đại Nội - Kinh thành Huế
+            </p>
+          </div>
+          <div class="badge">UNESCO 1993</div>
+        </div>
+        <div class="heritage-body">
+          <div class="lang-block">
+            <div class="lang-label">🇯🇵 日本語</div>
+            <p>
+              1802年から1945年まで、グエン朝13代の皇帝が居住し政治を行っていた場所です。城壁の総延長は10kmにも及び、北京の紫禁城をモデルに建設されました。現在も修復が続けられており、ベトナム最大の歴史的建造物群です。
+            </p>
+          </div>
+          <div class="lang-block">
+            <div class="lang-label">🇻🇳 Tiếng Việt</div>
+            <p>
+              Đại Nội là nơi ở và làm việc của 13 vị vua triều Nguyễn từ 1802
+              đến 1945. Tường thành dài 10km, được xây dựng theo mô hình Tử Cấm
+              Thành Bắc Kinh. Hiện vẫn đang được trùng tu và là quần thể di tích
+              lớn nhất Việt Nam.
+            </p>
+          </div>
+        </div>
+        <div style="padding: 0 24px 24px">
+          <img
+            src="./dai-noi-hue-15.webp"
+            alt="フエ王宮"
+            style="width: 100%; border-radius: 8px"
+          />
+        </div>
+      </div>
+
+      <div class="heritage-block fade-up">
+        <div
+          class="heritage-header"
+          style="background: linear-gradient(90deg, #3a5a2c, #5a7a3a)"
+        >
+          <div>
+            <h3>🌿 王陵群（皇帝の陵墓）</h3>
+            <p style="font-size: 13px; opacity: 0.8">Lăng tẩm các vua Nguyễn</p>
+          </div>
+          <div
+            class="badge"
+            style="
+              border-color: #8bc44a;
+              color: #8bc44a;
+              background: rgba(139, 196, 74, 0.2);
+            "
+          >
+            7つの陵墓
+          </div>
+        </div>
+        <div class="heritage-body">
+          <div class="lang-block">
+            <div class="lang-label">🇯🇵 日本語</div>
+            <p>
+              グエン朝の皇帝たちが眠る7つの王陵は、それぞれ独自の建築様式を持ちます。中でもトゥドゥック帝陵は詩的な美しさで知られ、皇帝自身が設計に関わったとされています。フエ郊外に点在し、自転車で巡るのがおすすめです。
+            </p>
+          </div>
+          <div class="lang-block">
+            <div class="lang-label">🇻🇳 Tiếng Việt</div>
+            <p>
+              7 lăng tẩm của các vua Nguyễn, mỗi lăng mang phong cách kiến trúc
+              độc đáo. Lăng Tự Đức nổi tiếng với vẻ đẹp thơ mộng, được cho là do
+              chính vua thiết kế. Nằm rải rác ngoại ô Huế, lý tưởng để khám phá
+              bằng xe đạp.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <hr class="section-sep" />
+
+    <!-- ===================== FOOD ===================== -->
+    <section id="food">
+      <div class="section-label fade-up">Local Cuisine / 郷土料理</div>
+      <h2 class="section-title fade-up">フエのグルメ</h2>
+      <div class="section-divider fade-up"></div>
+      <p
+        class="fade-up"
+        style="font-size: 14px; color: var(--muted); margin-bottom: 28px"
+      >
+        フエ料理はベトナム三大料理のひとつ。スパイシーで繊細、宮廷料理の伝統を今に受け継いでいます。<br />
+        <em style="color: var(--brown)"
+          >Ẩm thực Huế - một trong ba nền ẩm thực lớn của Việt Nam, cay nồng và
+          tinh tế.</em
+        >
+      </p>
+      <div class="food-grid">
+        <div class="food-card fade-up">
+          <div class="food-img-area">
+            <img src="./bunbohue.jpg" alt="Bún bò Huế" />
+          </div>
+          <div class="food-info">
+            <div class="food-name">Bún bò Huế</div>
+            <p class="food-desc-jp">
+              スパイシーで香り高い牛肉麺で、フエを代表する一品です。牛骨・レモングラス・エビペーストで丁寧に取ったスープが特徴で、豚足や揚げ春巻きと一緒に食べます。
+            </p>
+            <p class="food-desc-vn">
+              Bún bò Huế nổi tiếng với nước dùng cay nhẹ thơm mùi sả. Gồm thịt
+              bò, giò heo và chả Huế đặc trưng.
+            </p>
+            <span class="food-tag">🌶️ 辛口 / Cay</span>
+            <span class="food-tag">約30,000 VNĐ</span>
+          </div>
+        </div>
+        <div class="food-card fade-up">
+          <div class="food-img-area">
+            <img src="./bun-hen.jpg" alt="Bún hến" />
+          </div>
+          <div class="food-info">
+            <div class="food-name">Bún hến / Cơm hến</div>
+            <p class="food-desc-jp">
+              シジミを使ったフエの庶民料理。小さなシジミをピーナッツ・ハーブ・ねぎと和えて食べます。麺版（ブンヘン）とご飯版（コムヘン）があり、地元の人は朝食によく食べます。
+            </p>
+            <p class="food-desc-vn">
+              Món ăn dân dã đặc trưng của Huế. Hến xào ăn kèm bún hoặc cơm, rau
+              sống, lạc rang và mắm ruốc.
+            </p>
+            <span class="food-tag">🌿 ヘルシー / Lành mạnh</span>
+            <span class="food-tag">約20,000 VNĐ</span>
+          </div>
+        </div>
+        <div class="food-card fade-up">
+          <div class="food-img-area">
+            <img src="./quan-banh-beo-nam-loc-ngon-o-hue.jpg" alt="Bánh Huế" />
+          </div>
+          <div class="food-info">
+            <div class="food-name">Bánh Huế（バインフエ）</div>
+            <p class="food-desc-jp">
+              フエの伝統的な小菓子の総称。バインベオ（水草ケーキ）、バインナム（葉包みケーキ）、バインロック（タピオカケーキ）など種類が豊富。屋台や市場でセットで楽しめます。
+            </p>
+            <p class="food-desc-vn">
+              Tổng hợp các loại bánh truyền thống Huế: bánh bèo, bánh nậm, bánh
+              lọc. Tinh tế, nhỏ gọn, thường bán theo set tại chợ và vỉa hè.
+            </p>
+            <span class="food-tag">🎀 宮廷料理由来 / Cung đình</span>
+            <span class="food-tag">約50,000 VNĐ/set</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <hr class="section-sep" />
+
+    <!-- ===================== TIPS ===================== -->
+    <section id="tips">
+      <div class="section-label fade-up">Travel Tips / 旅のヒント</div>
+      <h2 class="section-title fade-up">フエへ行くなら</h2>
+      <div class="section-divider fade-up"></div>
+      <div class="tips-grid">
+        <div class="tip-card fade-up">
+          <span class="tip-icon">✈️</span>
+          <h4>アクセス</h4>
+          <p>
+            ハノイ・ホーチミンから国内線で約1時間。フエ・フーバイ国際空港から市内は約15分。
+          </p>
+        </div>
+        <div class="tip-card fade-up">
+          <span class="tip-icon">🌤️</span>
+          <h4>ベストシーズン</h4>
+          <p>
+            2〜4月が最もおすすめ。晴れが続き、気温も過ごしやすい（25〜30℃）。9〜11月は雨季で注意。
+          </p>
+        </div>
+        <div class="tip-card fade-up">
+          <span class="tip-icon">🚲</span>
+          <h4>移動手段</h4>
+          <p>
+            レンタル自転車・バイクが便利。王陵は市内から10〜15km。GrabやXe
+            Omも使いやすい。
+          </p>
+        </div>
+        <div class="tip-card fade-up">
+          <span class="tip-icon">💰</span>
+          <h4>予算目安</h4>
+          <p>
+            王宮入場：150,000 VNĐ。食事：20,000〜50,000
+            VNĐ。1日2,000〜3,000円あれば十分楽しめる。
+          </p>
+        </div>
+        <div class="tip-card fade-up">
+          <span class="tip-icon">🗣️</span>
+          <h4>言語</h4>
+          <p>
+            ベトナム語が公用語。観光地では英語も通じる。日本語は主要スポットで少し通じることも。
+          </p>
+        </div>
+        <div class="tip-card fade-up">
+          <span class="tip-icon">📸</span>
+          <h4>撮影スポット</h4>
+          <p>
+            王宮の午門・天地壇、フオン川の龍船、ティエンムー寺の朝日がおすすめ。
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <hr class="section-sep" />
+
+    <!-- ===================== ABOUT ME ===================== -->
+    <section id="me">
+      <div class="section-label fade-up">Author / 作者</div>
+      <h2 class="section-title fade-up">このサイトについて</h2>
+      <div class="section-divider fade-up"></div>
+      <div class="about-me fade-up">
+        <div class="avatar">L</div>
+        <div>
+          <h3>TRUONG VIET LINH（チュオン・ヴィト・リン）</h3>
+          <p class="role">東京福祉保育専門学校 国際IT学科 在籍中</p>
+          <p>
+            ベトナム・フエ市出身。2023年に来日し、現在は東京でITエンジニアを目指して勉強中です。このサイトは学校の課題として
+            HTML・CSS
+            を学ぶ中で、自分の故郷をより多くの方に知ってもらいたいという思いで制作しました。フエの歴史・文化・料理の魅力が伝わると嬉しいです。
+          </p>
+          <div class="skill-tags">
+            <span class="skill-tag">HTML / CSS</span>
+            <span class="skill-tag">JavaScript 学習中</span>
+            <span class="skill-tag">Java / C言語</span>
+            <span class="skill-tag">日本語 N2</span>
+            <span class="skill-tag">GitHub</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== FOOTER ===================== -->
+    <footer>
+      <p>
+        © 2026 Huế Introduction Website — Made by <span>TRUONG VIET LINH</span>
+      </p>
+      <p style="margin-top: 8px; font-size: 12px">
+        東京福祉保育専門学校 国際IT学科 ／ GitHub:
+        <a href="https://linhtaro.github.io/www.jp/" style="color: #c9963a"
+          >linhtaro.github.io/www.jp</a
+        >
+      </p>
+    </footer>
+
+    <!-- Back to top -->
+    <button class="back-to-top" id="backToTop" aria-label="トップへ戻る">
+      ↑
+    </button>
+
+    <!-- JS tách riêng - đặt cuối body -->
+    <script src="script.js"></script>
+  </body>
+</html>
